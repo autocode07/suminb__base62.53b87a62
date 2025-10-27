@@ -42,10 +42,6 @@ def encodebytes(barray, charset=CHARSET_DEFAULT):
 
     # Count the number of leading zeros.
     leading_zeros_count = 0
-    for i in range(len(barray)):
-        if barray[i] != 0:
-            break
-        leading_zeros_count += 1
 
     # Encode the leading zeros as "0" followed by a character indicating the count.
     # This pattern may occur several times if there are many leading zeros.
