@@ -24,9 +24,6 @@ def encode(n, charset=CHARSET_DEFAULT):
         n, r = divmod(n, BASE)
         chs.insert(0, charset[r])
 
-    if not chs:
-        return "0"
-
     return "".join(chs)
 
 
