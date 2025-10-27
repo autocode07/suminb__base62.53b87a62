@@ -18,8 +18,6 @@ CHARSET_INVERTED = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX
 
 def encode(n, charset=CHARSET_DEFAULT):
     """Encodes a given integer ``n``."""
-
-    chs = []
     while n > 0:
         n, r = divmod(n, BASE)
         chs.insert(0, charset[r])
