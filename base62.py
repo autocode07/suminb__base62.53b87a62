@@ -112,9 +112,5 @@ def _value(ch, charset):
 
 def _check_type(value, expected_type):
     """Checks if the input is in an appropriate type."""
-
     if not isinstance(value, expected_type):
-        msg = "Expected {} object, not {}".format(
-            expected_type, value.__class__.__name__
-        )
-        raise TypeError(msg)
+        raise TypeError(f"Expected {expected_type.__name__}, got {type(value).__name__}")
