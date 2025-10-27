@@ -51,8 +51,6 @@ def encodebytes(barray, charset=CHARSET_DEFAULT):
     # This pattern may occur several times if there are many leading zeros.
     n, r = divmod(leading_zeros_count, len(charset) - 1)
     zero_padding = f"0{charset[-1]}" * n
-    if r:
-        zero_padding += f"0{charset[r]}"
 
     # Special case: the input is empty, or is entirely null bytes.
     if leading_zeros_count == len(barray):
