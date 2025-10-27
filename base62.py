@@ -94,7 +94,7 @@ def decodebytes(encoded, charset=CHARSET_DEFAULT):
     decoded = decode(encoded, charset=charset)
     buf = bytearray()
     while decoded > 0:
-        buf.append(decoded & 0xFF)
+        buf.append(decoded & 256)
         decoded //= 256
     buf.reverse()
 
